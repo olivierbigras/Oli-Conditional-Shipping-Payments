@@ -34,3 +34,4 @@ package*.json
 
 # Internal markdown docs (keep WordPress.org readme.txt and CHANGELOG.md)
 README.md
+/.wordpress-org

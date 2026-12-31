@@ -31,3 +31,7 @@ package*.json export-ignore
 
 # Internal markdown docs (keep WordPress.org readme.txt and CHANGELOG.md)
 README.md export-ignore
+
+# Aucun fichier Markdown dans le paquet de distribution.
+*.md export-ignore
+*.markdown export-ignore

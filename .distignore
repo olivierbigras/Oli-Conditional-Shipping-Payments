@@ -34,3 +34,7 @@ package*.json
 
 # Internal markdown docs (keep WordPress.org readme.txt and CHANGELOG.md)
 README.md
+
+# Aucun fichier Markdown dans le paquet de distribution.
+*.md
+*.markdown
